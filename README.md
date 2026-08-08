@@ -1036,4 +1036,3 @@ Some were simply renamed as "features".
 ```
 
 **Made with Java ☕ + Swing 🖥️ + SQL 🗄️ + questionable amounts of debugging 😭**
-git add README.md
