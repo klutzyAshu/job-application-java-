@@ -157,18 +157,6 @@ job_portal
 
 ## Step 1 — Start MySQL/MariaDB
 
-### Windows
-
-If you're using XAMPP:
-
-1. Open **XAMPP Control Panel**
-2. Start **MySQL**
-3. Make sure MySQL shows:
-
-```text
-Running
-```
-
 ### Linux
 
 For MariaDB:
@@ -188,6 +176,17 @@ Check status:
 ```bash
 sudo systemctl status mariadb
 ```
+
+### Windows
+
+If you're using XAMPP:
+
+1. Open **XAMPP Control Panel**
+2. Start **MySQL**
+3. Make sure MySQL shows:
+
+```text
+Running
 
 ### macOS
 
