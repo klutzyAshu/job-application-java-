@@ -1,4 +1,4 @@
-# 💼 getHired — Job Portal
+# 💼 Job Portal
 
 > **"Because sending your résumé to 47 companies and getting 0 replies wasn't enough pain."** 😭💻
 
