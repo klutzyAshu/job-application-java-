@@ -12,4 +12,4 @@ public class Main {
 
         SwingUtilities.invokeLater(LoginPage::new);
     }
-}
+} 
